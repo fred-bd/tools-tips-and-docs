@@ -21,4 +21,9 @@ git branch -m <old-name> <new-name>
 
 # Reverting
 git revert --no-commit <commit>
+
+# Configure a bare repo
+gcl --bare git@github.com:fred-bd/tools-tips-and-docs.git tips-and-docs/.bare
+cd tips-and-docs
+echo "gitdir: $PWD/.bare" > .git
 ```
