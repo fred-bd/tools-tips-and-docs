@@ -16,6 +16,11 @@ git branch -d health-checks      # local
 # Refresh credentials on MacOS
 git config --global credential.helper osxkeychain
 
+
+# Configure user / email
+git config --global user.email "bede.apps@gmail.com"
+git config --global user.name "Frederico Bede"
+
 # Rename branch
 git branch -m <old-name> <new-name>
 
